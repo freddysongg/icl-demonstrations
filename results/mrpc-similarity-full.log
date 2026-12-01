@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Done for glue-mrpc_random seed=100
+Done for glue-mrpc_random seed=13
+Done for glue-mrpc_random seed=21
+Done for glue-mrpc_random seed=42
+Done for glue-mrpc_random seed=87
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+seed 100, mean TF-IDF cosine similarity: {'random': 0.010499621825538891, 'similar': 0.055676429670005315}
+seed 100, random demonstrations: macro-F1=0.5496
+seed 100, similar demonstrations: macro-F1=0.5826
+Seed 100 reproduces the pilot matches, prompt truncation, and predictions.
+seed 13, mean TF-IDF cosine similarity: {'random': 0.010254854468999293, 'similar': 0.05625340995281233}
+seed 13, random demonstrations: macro-F1=0.5802
+seed 13, similar demonstrations: macro-F1=0.5845
+seed 21, mean TF-IDF cosine similarity: {'random': 0.010493640250831378, 'similar': 0.05541459112821084}
+seed 21, random demonstrations: macro-F1=0.5707
+seed 21, similar demonstrations: macro-F1=0.5653
+seed 42, mean TF-IDF cosine similarity: {'random': 0.010150403342581443, 'similar': 0.0555161737456756}
+seed 42, random demonstrations: macro-F1=0.5607
+seed 42, similar demonstrations: macro-F1=0.5854
+seed 87, mean TF-IDF cosine similarity: {'random': 0.010348719783241074, 'similar': 0.054936462837876315}
+seed 87, random demonstrations: macro-F1=0.5775
+seed 87, similar demonstrations: macro-F1=0.5952

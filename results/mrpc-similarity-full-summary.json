@@ -1,0 +1,132 @@
+{
+  "per_seed": {
+    "100": {
+      "queries_with_higher_cosine": 408,
+      "random": {
+        "macro_f1": 0.5496489911254361,
+        "accuracy": 0.571078431372549,
+        "mean_cosine_similarity": 0.01049962182553889,
+        "mean_visible_cosine_similarity": 0.010436925465672724
+      },
+      "similar": {
+        "macro_f1": 0.5826324164582859,
+        "accuracy": 0.6029411764705882,
+        "mean_cosine_similarity": 0.055676429670005315,
+        "mean_visible_cosine_similarity": 0.05524984485938077
+      },
+      "similar_minus_random_macro_f1": 0.032983425332849814
+    },
+    "13": {
+      "queries_with_higher_cosine": 408,
+      "random": {
+        "macro_f1": 0.5802469135802468,
+        "accuracy": 0.5980392156862745,
+        "mean_cosine_similarity": 0.010254854468999293,
+        "mean_visible_cosine_similarity": 0.010234069930851936
+      },
+      "similar": {
+        "macro_f1": 0.5844795936329117,
+        "accuracy": 0.6029411764705882,
+        "mean_cosine_similarity": 0.05625340995281234,
+        "mean_visible_cosine_similarity": 0.05611363846087198
+      },
+      "similar_minus_random_macro_f1": 0.004232680052664861
+    },
+    "21": {
+      "queries_with_higher_cosine": 408,
+      "random": {
+        "macro_f1": 0.5706964422767449,
+        "accuracy": 0.5833333333333334,
+        "mean_cosine_similarity": 0.01049364025083138,
+        "mean_visible_cosine_similarity": 0.010386958903468971
+      },
+      "similar": {
+        "macro_f1": 0.5653409090909092,
+        "accuracy": 0.5735294117647058,
+        "mean_cosine_similarity": 0.05541459112821082,
+        "mean_visible_cosine_similarity": 0.05541424349344702
+      },
+      "similar_minus_random_macro_f1": -0.005355533185835704
+    },
+    "42": {
+      "queries_with_higher_cosine": 408,
+      "random": {
+        "macro_f1": 0.5606861149367722,
+        "accuracy": 0.5784313725490197,
+        "mean_cosine_similarity": 0.010150403342581443,
+        "mean_visible_cosine_similarity": 0.01020703258990935
+      },
+      "similar": {
+        "macro_f1": 0.5853658536585367,
+        "accuracy": 0.6029411764705882,
+        "mean_cosine_similarity": 0.0555161737456756,
+        "mean_visible_cosine_similarity": 0.055575631740398916
+      },
+      "similar_minus_random_macro_f1": 0.024679738721764433
+    },
+    "87": {
+      "queries_with_higher_cosine": 408,
+      "random": {
+        "macro_f1": 0.5774797302417216,
+        "accuracy": 0.5980392156862745,
+        "mean_cosine_similarity": 0.010348719783241074,
+        "mean_visible_cosine_similarity": 0.010312310104613103
+      },
+      "similar": {
+        "macro_f1": 0.5952380952380952,
+        "accuracy": 0.6176470588235294,
+        "mean_cosine_similarity": 0.054936462837876315,
+        "mean_visible_cosine_similarity": 0.054995948876719734
+      },
+      "similar_minus_random_macro_f1": 0.01775836499637362
+    }
+  },
+  "validation_pairs": 408,
+  "seeds": [
+    100,
+    13,
+    21,
+    42,
+    87
+  ],
+  "mean_and_sample_sd_macro_f1": {
+    "random": {
+      "mean": 0.5677516384321843,
+      "sample_sd": 0.012620093132978984
+    },
+    "similar": {
+      "mean": 0.5826113736157478,
+      "sample_sd": 0.010825674262740425
+    }
+  },
+  "similar_minus_random_macro_f1": {
+    "mean": 0.014859735183563405,
+    "sample_sd": 0.01545067996004803,
+    "minimum": -0.005355533185835704,
+    "maximum": 0.032983425332849814,
+    "positive_seeds": 4
+  },
+  "mean_fully_visible_cosine_similarity": {
+    "random": 0.010315459398903217,
+    "similar": 0.05546986148616368
+  },
+  "fully_visible_demonstrations_per_prompt": {
+    "min": 11,
+    "max": 16,
+    "mean": 13.93235294117647
+  },
+  "candidate_contexts_truncated": 3978,
+  "paired_candidate_contexts": 4080,
+  "total_inference_seconds": 1102.777184112,
+  "pilot_prompt_and_prediction_parity": true,
+  "checkpoint_sha256": "68d05bbaaea4411589363df4629129b62033e8e46bb6f8a174ff94318b3db928",
+  "dataset_revision": "bcdcba79d07bc864c1c254ccfcedcce55bcc9a8c",
+  "metaicl_revision": "ec0f1c199965f54d4b4d35556e5ca9ba0a6719ab",
+  "candidate_label_order": [
+    "equivalent",
+    "not_equivalent"
+  ],
+  "torch": "2.14.0+cu132",
+  "transformers": "5.22.2",
+  "sklearn": "1.9.1"
+}
