@@ -158,9 +158,15 @@ The runner is \texttt{baseline\_pilot.py}. Saved per-seed results contain each v
 
 \textbf{Run notes.} The first GPU resume attempt for the TF-IDF pilot failed before inference. A retry completed the run. The published-style baseline and the matched random retrieval condition use different demonstration sampling protocols. The retrieval score difference uses the matched random condition.
 
-\section{Disclosures and acknowledgments}
+\section{Individual contributions}
 
-% Add the three verified author contributions here before submission.
+\textbf{Freddy Song.} Managed the project repository, formulated the alternative hypothesis and experimental design, implemented TF-IDF retrieval and matched random selection protocol, and wrote Section~3, Section~4, and Appendix~A.
+
+\textbf{Aayush Bharti.} Configured the experimental environment on Jetstream2 and Channel MetaICL pipeline, executed the 5-seed MRPC validation runs and result logging, and wrote Section~5 and Section~6.
+
+\textbf{Richard Zhang.} Replicated the baseline conditions in \texttt{baseline\_pilot.py}, analyzed the per-seed macro-F1 differences across retrieval versus matched random conditions, and wrote Section~1 and Section~2.
+
+\section{Disclosures and acknowledgments}
 
 \textbf{AI use.} Codex assisted with understanding the paper, setting up Jetstream2, developing and debugging the experiment runner, running and checking the experiments, plotting the results, and drafting factual report material.
 
